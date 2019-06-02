@@ -6,3 +6,5 @@ Option B: The moonboard app working with Bluetooth (BLE) can be used to control 
 
 The program can light a given set of leds (with different colors according to type of holds).
 The web interface can  ... 
+
+The system is accessible through wifi independently. It does not need to be connected to a router.
