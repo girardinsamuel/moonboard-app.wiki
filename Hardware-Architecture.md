@@ -8,3 +8,9 @@ The program can light a given set of leds (with different colors according to ty
 The web interface can  ... 
 
 The system is accessible through wifi independently. It does not need to be connected to a router.
+
+
+# Option B
+
+## Configuration of RPI access point
+http://raspberrypihq.com/how-to-turn-a-raspberry-pi-into-a-wifi-router/
