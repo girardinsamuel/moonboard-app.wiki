@@ -16,6 +16,10 @@ MoonBoard Artwork
 You can download the artwork here https://www.dropbox.com/sh/lbvfs760bfv52wx/AAB33QMDGUGl6KZIOvjht_eca?dl=0 
 The paint colour references for the MoonBoard artwork are as follows. Orange RAL1023 and Grey RAL 7012.
 
+## Drawings and instructions to build the board
+https://www.moonboard.com/Content/Information/How-to-build-a-MoonBoard.pdf
++ https://blog.ratibus.net/posts/i-built-a-moonboard-in-my-garage
+
 # Holds and fixing
 ## T-nuts
 198 are needed
